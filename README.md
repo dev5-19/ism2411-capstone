@@ -1,6 +1,6 @@
 # Finance Capstone Project - Bank Loan Analysis
 
-YouTube Video: Coming soon
+YouTube Video:https://youtu.be/OaMp9X_BaB0
 
 Dev Patel
 ISM 2411 - Python for Business
